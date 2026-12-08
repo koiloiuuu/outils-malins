@@ -16,6 +16,8 @@ Le réencodage retire les métadonnées EXIF courantes, mais ne constitue pas un
 
 Le décodeur fournit des explications générales. Les permissions exactes et leur portée dépendent du système d’exploitation, de sa version, de l’appareil et de l’application. Consultez la documentation du fabricant pour prendre une décision concernant une application précise.
 
+Références : [Apple — Contrôler l’accès des apps aux informations](https://support.apple.com/guide/iphone/control-access-to-information-in-apps-iph251e92810/ios) · [Aide Android — Modifier les autorisations des applications](https://support.google.com/android/answer/9431959?hl=fr).
+
 ## Utilisation et hébergement
 
 Ouvrir `index.html` dans un navigateur moderne ou publier le dossier à la racine d’un site statique tel que GitHub Pages. Aucun processus de compilation n’est requis.
